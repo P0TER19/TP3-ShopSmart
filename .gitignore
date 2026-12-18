@@ -1,0 +1,13 @@
+# Build / dépendances
+target/
+node_modules/
+dist/
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+# Fichiers Office temporaires
+~$*
